@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>MGT-FEED-TITLE</title><link>https://example.com/</link><description>chan desc</description>
+<item><title>MGT-ITEM-ONE &lt;img src=x onerror=alert(1)&gt;</title><link>https://example.com/1</link>
+<description>MGT-DESC-MARKER &lt;img src=x onerror=alert(document.domain)&gt; and &lt;script&gt;alert(2)&lt;/script&gt; plus raw [[Main Page]] {{subst:PAGENAME}}</description></item>
+<item><title>MGT-ITEM-TWO</title><link>javascript:alert(3)</link>
+<description><![CDATA[CDATA-MARKER <img src=x onerror=alert(4)> <b>bold</b> <a href="javascript:alert(5)">clickme</a>]]></description></item>
+</channel></rss>
